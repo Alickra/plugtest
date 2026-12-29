@@ -1,0 +1,27 @@
+{
+  "name": "plugtest",
+  "version": "0.1.0",
+  "description": "End-to-end tests for Paper plugins against a real server using Mineflayer-style bot steps. Zero-dependency CLI + library + MCP server.",
+  "type": "module",
+  "bin": {
+    "plugtest": "bin/plugtest.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/plugtest.js run examples/join-and-chat.plugtest.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT"
+}

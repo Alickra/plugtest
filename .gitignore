@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+tmp/
+plugtest-report.md
+plugtest-report.json
+coverage/

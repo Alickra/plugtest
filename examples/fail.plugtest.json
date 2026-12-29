@@ -1,0 +1,20 @@
+{
+  "name": "fail-demo",
+  "description": "Intentionally failing example: asserts a plugin name that the mock server never reports, so reports show step index + expected/actual.",
+  "server": {
+    "command": "java -jar server.jar nogui",
+    "readyRegex": "Done \\(.*\\)! For help",
+    "timeoutMs": 60000
+  },
+  "bot": {
+    "username": "TestBot",
+    "host": "127.0.0.1",
+    "port": 25565
+  },
+  "steps": [
+    { "do": "join" },
+    { "do": "chat", "text": "/plugins" },
+    { "expect": "chat", "contains": "NotInstalledPlugin" },
+    { "expect": "noError" }
+  ]
+}
